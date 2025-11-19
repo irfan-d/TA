@@ -1,0 +1,10 @@
+{
+  "tasks": {
+    "dev": "deno run --allow-net --allow-env --allow-read ./src/server.js"
+  },
+  "imports": {
+    "@oak/oak": "https://deno.land/x/oak@v12.5.0/mod.ts",
+    "@std/dotenv": "https://deno.land/std@0.201.0/dotenv/mod.ts",
+    "@supabase/supabase-js": "npm:@supabase/supabase-js@2.43.0"
+  }
+}
